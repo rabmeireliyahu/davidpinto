@@ -2362,5 +2362,14 @@
       <itunes:duration>00:05:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Yaakov et Essav  d’incroyables retrouvailles après 30 ans</title>
+      <description>Yaakov et Essav  d’incroyables retrouvailles après 30 ans</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Yaakov%20et%20Essav%20%20d%E2%80%99incroyables%20retrouvailles%20apr%C3%A8s%2030%20ans.mp3" length="12480044" type="audio/mpeg"/>
+      <guid isPermaLink="false">Yaakov et Essav  d’incroyables retrouvailles après 30 ans.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 10:58:32 -0000</pubDate>
+      <itunes:duration>00:12:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
