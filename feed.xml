@@ -2380,5 +2380,14 @@
       <itunes:duration>00:06:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Voir et ne jamais oublier</title>
+      <description>Voir et ne jamais oublier</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Voir%20et%20ne%20jamais%20oublier.mp3" length="5670932" type="audio/mpeg"/>
+      <guid isPermaLink="false">Voir et ne jamais oublier.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 08:30:55 -0000</pubDate>
+      <itunes:duration>00:06:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
