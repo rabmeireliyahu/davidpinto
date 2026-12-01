@@ -2389,5 +2389,14 @@
       <itunes:duration>00:06:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Honorer ses parents, c'est honorer Hachem</title>
+      <description>Honorer ses parents, c'est honorer Hachem</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Honorer%20ses%20parents%2C%20c%27est%20honorer%20Hachem.mp3" length="5694572" type="audio/mpeg"/>
+      <guid isPermaLink="false">Honorer ses parents, c'est honorer Hachem.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 00:28:05 -0000</pubDate>
+      <itunes:duration>00:06:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
