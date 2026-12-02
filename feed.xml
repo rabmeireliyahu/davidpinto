@@ -2407,5 +2407,14 @@
       <itunes:duration>00:05:50</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Le miracle de Hanoucca – Un souvenir éternel ｜ Rabbi David Hanania Pinto à Raanana</title>
+      <description>Le miracle de Hanoucca – Un souvenir éternel ｜ Rabbi David Hanania Pinto à Raanana</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Le%20miracle%20de%20Hanoucca%20%E2%80%93%20Un%20souvenir%20%C3%A9ternel%20%EF%BD%9C%20Rabbi%20David%20Hanania%20Pinto%20%C3%A0%20Raanana.mp3" length="48907388" type="audio/mpeg"/>
+      <guid isPermaLink="false">Le miracle de Hanoucca – Un souvenir éternel ｜ Rabbi David Hanania Pinto à Raanana.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 15:29:17 -0000</pubDate>
+      <itunes:duration>00:54:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
