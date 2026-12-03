@@ -2416,5 +2416,14 @@
       <itunes:duration>00:54:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Le miracle de Hanouka, un souvenir éternel</title>
+      <description>Le miracle de Hanouka, un souvenir éternel</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Le%20miracle%20de%20Hanouka%2C%20un%20souvenir%20%C3%A9ternel.mp3" length="48907388" type="audio/mpeg"/>
+      <guid isPermaLink="false">Le miracle de Hanouka, un souvenir éternel.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 23:30:04 -0000</pubDate>
+      <itunes:duration>00:54:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
