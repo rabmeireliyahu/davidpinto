@@ -2425,5 +2425,14 @@
       <itunes:duration>00:54:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Les lumières de Hanouka ont un effet sur nous</title>
+      <description>Les lumières de Hanouka ont un effet sur nous</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Les%20lumi%C3%A8res%20de%20Hanouka%20ont%20un%20effet%20sur%20nous.mp3" length="5029388" type="audio/mpeg"/>
+      <guid isPermaLink="false">Les lumières de Hanouka ont un effet sur nous.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 23:32:30 -0000</pubDate>
+      <itunes:duration>00:07:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
