@@ -2443,5 +2443,14 @@
       <itunes:duration>00:06:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Yossef Ha’Tsaddik</title>
+      <description>Yossef Ha’Tsaddik</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Yossef%20Ha%E2%80%99Tsaddik.mp3" length="5393204" type="audio/mpeg"/>
+      <guid isPermaLink="false">Yossef Ha’Tsaddik.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 07:43:05 -0000</pubDate>
+      <itunes:duration>00:06:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
