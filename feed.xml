@@ -2434,5 +2434,14 @@
       <itunes:duration>00:07:17</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Titus et la lumière éternelle de la Menorah</title>
+      <description>Titus et la lumière éternelle de la Menorah</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Titus%20et%20la%20lumi%C3%A8re%20%C3%A9ternelle%20de%20la%20Menorah.mp3" length="5657756" type="audio/mpeg"/>
+      <guid isPermaLink="false">Titus et la lumière éternelle de la Menorah.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 23:39:08 -0000</pubDate>
+      <itunes:duration>00:06:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
