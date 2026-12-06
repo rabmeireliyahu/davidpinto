@@ -2461,5 +2461,14 @@
       <itunes:duration>00:06:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Hanoucca – Chaque jour a son miracle ｜ Rabbi David Hanania Pinto</title>
+      <description>Hanoucca – Chaque jour a son miracle ｜ Rabbi David Hanania Pinto</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Hanoucca%20%E2%80%93%20Chaque%20jour%20a%20son%20miracle%20%EF%BD%9C%20Rabbi%20David%20Hanania%20Pinto.mp3" length="5315420" type="audio/mpeg"/>
+      <guid isPermaLink="false">Hanoucca – Chaque jour a son miracle ｜ Rabbi David Hanania Pinto.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 18:56:07 -0000</pubDate>
+      <itunes:duration>00:06:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
