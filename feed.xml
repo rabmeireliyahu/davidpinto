@@ -2479,5 +2479,14 @@
       <itunes:duration>00:06:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Réfléchi avant de parler</title>
+      <description>Réfléchi avant de parler</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/R%C3%A9fl%C3%A9chi%20avant%20de%20parler.mp3" length="5070332" type="audio/mpeg"/>
+      <guid isPermaLink="false">Réfléchi avant de parler.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 03:08:05 -0000</pubDate>
+      <itunes:duration>00:05:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
