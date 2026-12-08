@@ -2488,5 +2488,14 @@
       <itunes:duration>00:05:56</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Vivre aujourd'hui les miracles de Hanouka</title>
+      <description>Vivre aujourd'hui les miracles de Hanouka</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Vivre%20aujourd%27hui%20les%20miracles%20de%20Hanouka.mp3" length="5315420" type="audio/mpeg"/>
+      <guid isPermaLink="false">Vivre aujourd'hui les miracles de Hanouka.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 03:19:25 -0000</pubDate>
+      <itunes:duration>00:06:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
