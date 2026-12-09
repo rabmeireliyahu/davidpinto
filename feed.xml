@@ -2506,5 +2506,14 @@
       <itunes:duration>00:06:42</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Un Robot Juif</title>
+      <description>Un Robot Juif</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Un%20Robot%20Juif.mp3" length="3571148" type="audio/mpeg"/>
+      <guid isPermaLink="false">Un Robot Juif.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 03:27:21 -0000</pubDate>
+      <itunes:duration>00:05:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
