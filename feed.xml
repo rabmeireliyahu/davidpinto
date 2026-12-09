@@ -2524,5 +2524,14 @@
       <itunes:duration>00:06:50</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Le miracle de Hanoucca chez Rabbi Haïm Pinto ｜ Vidéo IA</title>
+      <description>Le miracle de Hanoucca chez Rabbi Haïm Pinto ｜ Vidéo IA</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Le%20miracle%20de%20Hanoucca%20chez%20Rabbi%20Ha%C3%AFm%20Pinto%20%EF%BD%9C%20Vid%C3%A9o%20IA.mp3" length="2305340" type="audio/mpeg"/>
+      <guid isPermaLink="false">Le miracle de Hanoucca chez Rabbi Haïm Pinto ｜ Vidéo IA.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 11:25:19 -0000</pubDate>
+      <itunes:duration>00:02:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
