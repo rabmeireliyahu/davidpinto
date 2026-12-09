@@ -2515,5 +2515,14 @@
       <itunes:duration>00:05:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Hannouca – Une mitsva crée de la lumière ｜ Rabbi David Hanania Pinto</title>
+      <description>Hannouca – Une mitsva crée de la lumière ｜ Rabbi David Hanania Pinto</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Hannouca%20%E2%80%93%20Une%20mitsva%20cr%C3%A9e%20de%20la%20lumi%C3%A8re%20%EF%BD%9C%20Rabbi%20David%20Hanania%20Pinto.mp3" length="7563260" type="audio/mpeg"/>
+      <guid isPermaLink="false">Hannouca – Une mitsva crée de la lumière ｜ Rabbi David Hanania Pinto.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 03:27:50 -0000</pubDate>
+      <itunes:duration>00:06:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
