@@ -2533,5 +2533,14 @@
       <itunes:duration>00:02:43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Hannouca – Tu te cherches, tu te trouves ｜ Rabbi David Hanania Pinto</title>
+      <description>Hannouca – Tu te cherches, tu te trouves ｜ Rabbi David Hanania Pinto</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Hannouca%20%E2%80%93%20Tu%20te%20cherches%2C%20tu%20te%20trouves%20%EF%BD%9C%20Rabbi%20David%20Hanania%20Pinto.mp3" length="59517812" type="audio/mpeg"/>
+      <guid isPermaLink="false">Hannouca – Tu te cherches, tu te trouves ｜ Rabbi David Hanania Pinto.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 19:24:47 -0000</pubDate>
+      <itunes:duration>00:53:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
