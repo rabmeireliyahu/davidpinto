@@ -2542,5 +2542,14 @@
       <itunes:duration>00:53:47</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Pense positivement, et tout ira bien !</title>
+      <description>Pense positivement, et tout ira bien !</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Pense%20positivement%2C%20et%20tout%20ira%20bien%20%21.mp3" length="3346556" type="audio/mpeg"/>
+      <guid isPermaLink="false">Pense positivement, et tout ira bien !.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 03:26:43 -0000</pubDate>
+      <itunes:duration>00:04:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
