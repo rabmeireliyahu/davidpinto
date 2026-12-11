@@ -2569,5 +2569,14 @@
       <itunes:duration>00:06:50</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Mettre Hachem dans sa vie</title>
+      <description>Mettre Hachem dans sa vie</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Mettre%20Hachem%20dans%20sa%20vie.mp3" length="5066588" type="audio/mpeg"/>
+      <guid isPermaLink="false">Mettre Hachem dans sa vie.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 03:35:13 -0000</pubDate>
+      <itunes:duration>00:06:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
