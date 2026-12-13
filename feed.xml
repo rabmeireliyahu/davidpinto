@@ -2596,5 +2596,14 @@
       <itunes:duration>00:05:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Se préparer à la venue du Machia’h</title>
+      <description>Se préparer à la venue du Machia’h</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Se%20pr%C3%A9parer%20%C3%A0%20la%20venue%20du%20Machia%E2%80%99h.mp3" length="5325164" type="audio/mpeg"/>
+      <guid isPermaLink="false">Se préparer à la venue du Machia’h.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 02:59:42 -0000</pubDate>
+      <itunes:duration>00:05:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
