@@ -2614,5 +2614,14 @@
       <itunes:duration>00:04:58</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Hachem ne fait que du bien</title>
+      <description>Hachem ne fait que du bien</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Hachem%20ne%20fait%20que%20du%20bien.mp3" length="6035996" type="audio/mpeg"/>
+      <guid isPermaLink="false">Hachem ne fait que du bien.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 03:06:27 -0000</pubDate>
+      <itunes:duration>00:05:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
