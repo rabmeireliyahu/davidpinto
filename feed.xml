@@ -2632,5 +2632,14 @@
       <itunes:duration>00:05:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Une bonne pensée est toujours accueillie favorablement</title>
+      <description>Une bonne pensée est toujours accueillie favorablement</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Une%20bonne%20pens%C3%A9e%20est%20toujours%20accueillie%20favorablement.mp3" length="3038060" type="audio/mpeg"/>
+      <guid isPermaLink="false">Une bonne pensée est toujours accueillie favorablement.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 03:16:49 -0000</pubDate>
+      <itunes:duration>00:04:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
