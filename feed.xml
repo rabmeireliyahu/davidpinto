@@ -2659,5 +2659,14 @@
       <itunes:duration>00:08:11</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Le rêve qui a éveillé la foi d’un père ｜ Rabbi David Hanania Pinto</title>
+      <description>Le rêve qui a éveillé la foi d’un père ｜ Rabbi David Hanania Pinto</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Le%20r%C3%AAve%20qui%20a%20%C3%A9veill%C3%A9%20la%20foi%20d%E2%80%99un%20p%C3%A8re%20%EF%BD%9C%20Rabbi%20David%20Hanania%20Pinto.mp3" length="6927044" type="audio/mpeg"/>
+      <guid isPermaLink="false">Le rêve qui a éveillé la foi d’un père ｜ Rabbi David Hanania Pinto.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 03:15:55 -0000</pubDate>
+      <itunes:duration>00:06:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
