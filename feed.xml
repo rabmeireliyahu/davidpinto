@@ -2677,5 +2677,14 @@
       <itunes:duration>00:51:41</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>J’ai été frappé de voir à quel point ce rêve était vrai</title>
+      <description>J’ai été frappé de voir à quel point ce rêve était vrai</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/J%E2%80%99ai%20%C3%A9t%C3%A9%20frapp%C3%A9%20de%20voir%20%C3%A0%20quel%20point%20ce%20r%C3%AAve%20%C3%A9tait%20vrai.mp3" length="6506972" type="audio/mpeg"/>
+      <guid isPermaLink="false">J’ai été frappé de voir à quel point ce rêve était vrai.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 03:23:52 -0000</pubDate>
+      <itunes:duration>00:06:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
