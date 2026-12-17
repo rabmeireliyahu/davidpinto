@@ -2668,5 +2668,14 @@
       <itunes:duration>00:06:43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>D’Alexandre le Grand jusqu’au Machia’h ｜ Rabbi David Hanania Pinto</title>
+      <description>D’Alexandre le Grand jusqu’au Machia’h ｜ Rabbi David Hanania Pinto</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/D%E2%80%99Alexandre%20le%20Grand%20jusqu%E2%80%99au%20Machia%E2%80%99h%20%EF%BD%9C%20Rabbi%20David%20Hanania%20Pinto.mp3" length="51966452" type="audio/mpeg"/>
+      <guid isPermaLink="false">D’Alexandre le Grand jusqu’au Machia’h ｜ Rabbi David Hanania Pinto.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 19:22:49 -0000</pubDate>
+      <itunes:duration>00:51:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
