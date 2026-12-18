@@ -2705,12 +2705,12 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’espoir</title>
-      <description>L’espoir</description>
-      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/L%E2%80%99espoir.mp3" length="5996948" type="audio/mpeg"/>
-      <guid isPermaLink="false">L’espoir.mp3</guid>
-      <pubDate>Fri, 18 Dec 2026 11:36:47 -0000</pubDate>
-      <itunes:duration>00:06:16</itunes:duration>
+      <title>L'envoyé d'Hachem</title>
+      <description>L'envoyé d'Hachem</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/L%27envoy%C3%A9%20d%27Hachem.mp3" length="5554268" type="audio/mpeg"/>
+      <guid isPermaLink="false">L'envoyé d'Hachem.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 11:37:26 -0000</pubDate>
+      <itunes:duration>00:06:54</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
