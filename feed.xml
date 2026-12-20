@@ -2713,5 +2713,14 @@
       <itunes:duration>00:06:54</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>L’avion a atterri puis a redécollé</title>
+      <description>L’avion a atterri puis a redécollé</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/L%E2%80%99avion%20a%20atterri%20puis%20a%20red%C3%A9coll%C3%A9.mp3" length="4822388" type="audio/mpeg"/>
+      <guid isPermaLink="false">L’avion a atterri puis a redécollé.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 03:00:20 -0000</pubDate>
+      <itunes:duration>00:04:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
