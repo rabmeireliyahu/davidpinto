@@ -2731,5 +2731,14 @@
       <itunes:duration>00:05:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Prier pour le mariage</title>
+      <description>Prier pour le mariage</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Prier%20pour%20le%20mariage.mp3" length="5845580" type="audio/mpeg"/>
+      <guid isPermaLink="false">Prier pour le mariage.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 03:06:50 -0000</pubDate>
+      <itunes:duration>00:05:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
