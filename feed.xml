@@ -2749,5 +2749,14 @@
       <itunes:duration>00:08:24</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>L'Ange</title>
+      <description>L'Ange</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/L%27Ange.mp3" length="5748476" type="audio/mpeg"/>
+      <guid isPermaLink="false">L'Ange.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:10 -0000</pubDate>
+      <itunes:duration>00:06:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
