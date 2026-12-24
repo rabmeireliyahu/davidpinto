@@ -2758,5 +2758,14 @@
       <itunes:duration>00:05:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Soixante dix ans en tant qu'Agouna</title>
+      <description>Soixante dix ans en tant qu'Agouna</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Soixante%20dix%20ans%20en%20tant%20qu%27Agouna.mp3" length="7873148" type="audio/mpeg"/>
+      <guid isPermaLink="false">Soixante dix ans en tant qu'Agouna.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 03:31:10 -0000</pubDate>
+      <itunes:duration>00:07:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
