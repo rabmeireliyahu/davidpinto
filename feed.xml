@@ -2785,5 +2785,14 @@
       <itunes:duration>00:50:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>La petite pièce qui a sauvé de la mort</title>
+      <description>La petite pièce qui a sauvé de la mort</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/La%20petite%20pi%C3%A8ce%20qui%20a%20sauv%C3%A9%20de%20la%20mort.mp3" length="7207940" type="audio/mpeg"/>
+      <guid isPermaLink="false">La petite pièce qui a sauvé de la mort.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 03:37:54 -0000</pubDate>
+      <itunes:duration>00:07:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
