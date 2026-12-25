@@ -2794,5 +2794,14 @@
       <itunes:duration>00:07:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Que souhaitons nous vraiment à nos enfants ？</title>
+      <description>Que souhaitons nous vraiment à nos enfants ？</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Que%20souhaitons%20nous%20vraiment%20%C3%A0%20nos%20enfants%20%EF%BC%9F.mp3" length="4812476" type="audio/mpeg"/>
+      <guid isPermaLink="false">Que souhaitons nous vraiment à nos enfants ？.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 03:39:31 -0000</pubDate>
+      <itunes:duration>00:06:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
