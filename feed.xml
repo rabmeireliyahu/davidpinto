@@ -2812,5 +2812,14 @@
       <itunes:duration>00:06:32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Quand viendra le Machia'h ？</title>
+      <description>Quand viendra le Machia'h ？</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Quand%20viendra%20le%20Machia%27h%20%EF%BC%9F.mp3" length="6070100" type="audio/mpeg"/>
+      <guid isPermaLink="false">Quand viendra le Machia'h ？.mp3</guid>
+      <pubDate>Sun, 27 Dec 2026 03:01:15 -0000</pubDate>
+      <itunes:duration>00:05:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
