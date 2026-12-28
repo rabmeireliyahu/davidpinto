@@ -2830,5 +2830,14 @@
       <itunes:duration>00:07:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Le miracle de l’électricité au Panama</title>
+      <description>Le miracle de l’électricité au Panama</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/Le%20miracle%20de%20l%E2%80%99%C3%A9lectricit%C3%A9%20au%20Panama.mp3" length="2942684" type="audio/mpeg"/>
+      <guid isPermaLink="false">Le miracle de l’électricité au Panama.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 03:13:00 -0000</pubDate>
+      <itunes:duration>00:04:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
