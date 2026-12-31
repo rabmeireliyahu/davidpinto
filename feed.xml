@@ -2893,5 +2893,14 @@
       <itunes:duration>00:39:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>La richesse et les honneurs viennent d’Hachem</title>
+      <description>La richesse et les honneurs viennent d’Hachem</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/La%20richesse%20et%20les%20honneurs%20viennent%20d%E2%80%99Hachem.mp3" length="7927556" type="audio/mpeg"/>
+      <guid isPermaLink="false">La richesse et les honneurs viennent d’Hachem.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 09:08:09 -0000</pubDate>
+      <itunes:duration>00:09:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
