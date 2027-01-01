@@ -2911,5 +2911,14 @@
       <itunes:duration>00:04:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>La puissance de la Tsédaka</title>
+      <description>La puissance de la Tsédaka</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/harav-david-pinto-shiurim/La%20puissance%20de%20la%20Ts%C3%A9daka.mp3" length="5165036" type="audio/mpeg"/>
+      <guid isPermaLink="false">La puissance de la Tsédaka.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 09:26:17 -0000</pubDate>
+      <itunes:duration>00:04:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
